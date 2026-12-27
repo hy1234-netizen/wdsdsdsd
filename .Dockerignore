@@ -1,0 +1,10 @@
+
+.git
+.vs
+build
+cmake-build-*
+*.sln
+*.vcxproj
+*.vcxproj.user
+Debug
+Release

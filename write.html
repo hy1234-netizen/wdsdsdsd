@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>시 작성 | 시의 바다</title>
+    <link rel="stylesheet" href="/templates/css">
+</head>
+<body>
+    <h1>시 작성</h1>
+
+<form method="POST" action="/write" accept-charset="UTF-8">
+    <p><input name="title" placeholder="시 제목" required></p>
+    <p><input name="author" placeholder="작성자" required></p>
+    <p><textarea name="content" placeholder="시 본문" required></textarea></p>
+    <button type="submit">시 저장</button>
+</form>
+</body>
+</html>
