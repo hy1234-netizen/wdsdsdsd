@@ -8,7 +8,7 @@ RUN apt-get update && apt-get install -y \
     cmake \
     git \
     libasio-dev \
-    libsqlite3-dev \
+    libpq-dev \
     ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 
@@ -22,7 +22,8 @@ FROM ubuntu:24.04
 WORKDIR /app
 
 RUN apt-get update && apt-get install -y \
-    libsqlite3-0 \
+    libpq5 \
+    ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 
 COPY --from=build /app/build/main /app/main
@@ -31,7 +32,6 @@ COPY index.html .
 COPY poems.html .
 COPY write.html .
 COPY style.css .
-COPY poems.db .
 
 ENV PORT=10000
 
