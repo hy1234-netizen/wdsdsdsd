@@ -192,3 +192,90 @@ form[action="/write"] button[type="submit"]:focus-visible {
 form[action="/write"] button[type="submit"]:active {
     transform: translateY(0);
 }
+/* =========================
+   시 작성 페이지 반응형
+========================= */
+
+.write-container {
+    width: 100%;
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 35px;
+    box-sizing: border-box;
+}
+
+.write-container h1 {
+    font-size: clamp(24px, 4vw, 36px);
+    margin-bottom: 25px;
+}
+
+.write-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.write-container input,
+.write-container textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+    border: 1px solid #35415a;
+    border-radius: 10px;
+    background: #101a2c;
+    color: #e6e9f6;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.write-container textarea {
+    min-height: 300px;
+    resize: vertical;
+    line-height: 1.8;
+}
+
+.write-container button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #526a91;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* 태블릿 */
+@media (max-width: 768px) {
+    .write-container {
+        margin: 25px auto;
+        padding: 25px;
+    }
+
+    .write-container textarea {
+        min-height: 280px;
+    }
+}
+
+/* 스마트폰 */
+@media (max-width: 480px) {
+    .write-container {
+        margin: 15px auto;
+        padding: 16px;
+    }
+
+    .write-container h1 {
+        margin-bottom: 18px;
+    }
+
+    .write-container input,
+    .write-container textarea {
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .write-container textarea {
+        min-height: 250px;
+    }
+}
